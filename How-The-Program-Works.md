@@ -17,6 +17,5 @@ This step as the name implies, stitches the split videos back together, I'm not 
 ### Step 7 - Cleaning Up The Workspace
 This deletes all of the files that were just made including input, output, workspace and everything in those folders, the only thing that it didn't delete was the output video which would at this point no be in the output location.
 
----
 ## Conclusion
 That's it! If you want to read more into how the program works, you can just open up the source code and there will be a lot of comments in there explaining what everything does and why it does it.
