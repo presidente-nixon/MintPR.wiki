@@ -5,4 +5,5 @@ This wiki explains hopefully all the questions that you may have and also how th
 Links:
 
 [All The Commands](https://github.com/presidente-nixon/Multiprocessing-for-FFmpeg-Interpolation/wiki/All-The-Commands)
+
 [How The Program Works](https://github.com/presidente-nixon/Multiprocessing-for-FFmpeg-Interpolation/wiki/How-The-Program-Works)
