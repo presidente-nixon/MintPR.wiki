@@ -1,7 +1,6 @@
 # The Steps
 The best way to describe how the program works is in steps, step 1, check inputs, step 2, setting up the workspace, step 3, reading different attributes of the input files and writing the findings, step 4, splitting up the videos, step 5, interpolation, step 6, stitching the split videos back together, step 7, cleaning up the workspace.
 
----
 ## Each Individual Step
 ### Step 1 - Checking The Inputs
 This step consists of mainly checking if you have selected a valid encoder, dynamic range, and, if you have standard version, how many instances you have, there are 2 valid encoders, there used to be 8, however, the other 6 encoders would not give enough performance gains that it did not matter at all to have them, the 2 valid encoders are h264 and hevc, if you have choosen something other than h264 and hevc, it will spit out an error, there are 2 valid dynamic ranges, they are sdr and hdr, if you choose something else, it will spit out an error and as for the instances, if you choose any number above 128, it will also spit out an error.
