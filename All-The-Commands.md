@@ -3,7 +3,6 @@ The syntax is: `interpolation filetype dynamicrange inlocation instances interpo
 
 `interpolation` is to initialize the program, `filetype` is the file format that the input videos are in, `dynamicrange` is the dynamic range of the input videos, `inlocation` is the location of the input video file(it MUST be absolute and must direct to the folder that the video/videos is/are in), `instances` is how many concurrent threads you want, `interpolatedrate` is what you want the output frame rate to be, `encoder` is what encoder you want, and `outlocation` is pretty much the same as the inlocation except it is for the ouput file.
 
----
 # The Details
 ## Interpolation
 `interpolation` is the simple name given to multiprocessing for ffmpeg interpolation, the way it works whenever you initialize it is by being in the externals folder which is where the file interpolation.bat is located.
@@ -22,6 +21,5 @@ The syntax is: `interpolation filetype dynamicrange inlocation instances interpo
 ## Outlocation
 `outlocation` is know in the code as outLocation, as the top description says, it's basically the same as the inlocation, it has to be an absolute path and it has to lead to the folder that the output video will go to.
 
----
 # Conclusion
 And that's it! Hopefully this explained well enough all of the different settings, what they do, what they mean, what options there are, and if you have any questions, feel free to create a discussion in the discussions tab.
