@@ -1,4 +1,3 @@
-# All The Commands
 ## The Basics
 The syntax is: `interpolation filetype dynamicrange inlocation instances interpolatedrate encoder outlocation`
 
