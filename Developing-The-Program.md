@@ -10,4 +10,4 @@ Click on the file, at the top of file explorer, it should come up with extract a
 Now you can start coding in interpolation.bat, externals/interpolation.bat, and externals/algorithm.bat. Just keep in mind that ffmpeg.exe and ffprobe.exe are both in the externals folder.
 
 # Conclusion
-That's all! When you think that you have created something good with this program, you can start a pull request, requesting to make changes to the software, make sure to check out the contributing.md file or go [here](https://github.com/presidente-nixon/mint-mpr/blob/main/CONTRIBUTING.md] to find out more on how to contribute to the project.
+That's all! When you think that you have created something good with this program, you can start a pull request, requesting to make changes to the software, make sure to check out the contributing.md file or go [here](https://github.com/presidente-nixon/mint-mpr/blob/main/CONTRIBUTING.md) to find out more on how to contribute to the project.
