@@ -1,12 +1,12 @@
 # Welcome
-Welcome to the Multiprocessing for FFmpeg Interpolation wiki!
+Welcome to the Mint mpr wiki!
 This wiki explains hopefully all the questions that you may have and also how the program works.
 
 # Links
-[All The Commands](https://github.com/presidente-nixon/Multiprocessing-for-FFmpeg-Interpolation/wiki/All-The-Commands)
+[All The Commands](https://github.com/presidente-nixon/mint-mpr/wiki/All-The-Commands)
 
-[Architecture](https://github.com/presidente-nixon/Multiprocessing-for-FFmpeg-Interpolation/wiki/Architecture)
+[Architecture](https://github.com/presidente-nixon/mint-mpr/wiki/Architecture)
 
-[Developing The Program](https://github.com/presidente-nixon/Multiprocessing-for-FFmpeg-Interpolation/wiki/Developing-The-Program)
+[Developing The Program](https://github.com/presidente-nixon/mint-mpr/wiki/Developing-The-Program)
 
-[How The Program Works](https://github.com/presidente-nixon/Multiprocessing-for-FFmpeg-Interpolation/wiki/How-The-Program-Works)
+[How The Program Works](https://github.com/presidente-nixon/mint-mpr/wiki/How-The-Program-Works)
