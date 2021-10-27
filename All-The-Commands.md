@@ -15,7 +15,7 @@ mintpr mkv hdr "location" 1 100 hevc "location"
 
 # The Details
 ## MintPR
-`MintPR` is the string you have to give to initialize the program, the way it works whenever you initialize it is by being in the externals folder which is where the file interpolation.bat is located.
+`mintpr` is the string you have to give to initialize the program, the way it works whenever you initialize it is by being in the externals folder which is where the file mintpr.bat is located.
 ## Filetype
 `filetype` is known in the code as fileType, it is the container format that the input videos are in, this is important so that we can know what files are the input files and also being able to read a lot of the attributes that the videos contain, like resolution and duration.
 ## Dynamicrange
