@@ -3,11 +3,11 @@ There are multiple files inside of MintPR and for the contibutors out there, I h
 
 # Each file
 ## mintpr.bat
-This is by far the simplest file, all this does is echo the copyright statement, and go into the externals folder to be primed and ready for the incoming command to externals.bat.
+This is by far the simplest file, all this does is echo the copyright statement, and go into the externals folder to be primed and ready for the incoming command to mintpr.bat.
+## externals/mintpr.bat
+This file handles from step 1-4 from the How The Program Works page, these steps include checking the inputs, setting up the workspace, reading different attributes of the input files & writing the findings, and splitting up the videos, to learn more click [here](https://github.com/presidente-nixon/MintPR/wiki/How-The-Program-Works).
 ## externals/interpolation.bat
-This file handles from step 1-4 from the How The Program Works page, these steps include checking the inputs, setting up the workspace, reading different attributes of the input files & writing the findings, and splitting up the videos, to learn more click [here](https://github.com/presidente-nixon/Multiprocessing-for-FFmpeg-Interpolation/wiki/How-The-Program-Works).
-## externals/algorithm.bat
-This file handles from step 5-7 from the How The Program Works page, these steps include interpolation, stitching the split videos back together, and cleaning up the workspace, to learn more click [here](https://github.com/presidente-nixon/Multiprocessing-for-FFmpeg-Interpolation/wiki/How-The-Program-Works).
+This file handles from step 5-7 from the How The Program Works page, these steps include interpolation, stitching the split videos back together, and cleaning up the workspace, to learn more click [here](https://github.com/presidente-nixon/MintPR/wiki/How-The-Program-Works).
 ## externals/ffmpeg.exe
 This is the backbone of the entire project, this is FFmpeg, this plays roles in step 4 and is the heart and soul of steps 5 and 6 from the How The Program Works page, these include splitting up the videos, interpolation, and stitching the split videos back together. The role it plays in step 4 is actually taking apart the videos.
 ## externals/ffprobe.exe
