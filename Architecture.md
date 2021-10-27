@@ -1,8 +1,8 @@
 # Description
-There are multiple files inside of multiprocessing for FFmpeg interpolation and for the contibutors out there, I have decided to make a wiki page explaining what each file does so that they can properly develop the progrm.
+There are multiple files inside of MintPR and for the contibutors out there, I have decided to make a wiki page explaining what each file does so that they can properly develop the progrm.
 
 # Each file
-## interpolation.bat
+## mintpr.bat
 This is by far the simplest file, all this does is echo the copyright statement, and go into the externals folder to be primed and ready for the incoming command to externals.bat.
 ## externals/interpolation.bat
 This file handles from step 1-4 from the How The Program Works page, these steps include checking the inputs, setting up the workspace, reading different attributes of the input files & writing the findings, and splitting up the videos, to learn more click [here](https://github.com/presidente-nixon/Multiprocessing-for-FFmpeg-Interpolation/wiki/How-The-Program-Works).
