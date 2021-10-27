@@ -5,7 +5,7 @@ The syntax is: `MintPR filetype dynamicrange inlocation instances interpolatedra
 
 # The Details
 ## MintPR
-`MintPR` is the simple name given to multiprocessing for ffmpeg interpolation, the way it works whenever you initialize it is by being in the externals folder which is where the file interpolation.bat is located.
+`MintPR` is the string you have to give to initialize the program, the way it works whenever you initialize it is by being in the externals folder which is where the file interpolation.bat is located.
 ## Filetype
 `filetype` is known in the code as fileType, it is the container format that the input videos are in, this is important so that we can know what files are the input files and also being able to read a lot of the attributes that the videos contain, like resolution and duration.
 ## Dynamicrange
