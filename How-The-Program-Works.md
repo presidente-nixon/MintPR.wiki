@@ -6,7 +6,7 @@ The best way to describe how the program works is in steps, step 1, check inputs
 This step consists of mainly checking if you have selected a valid encoder, dynamic range, and, if you have standard version, how many instances you have, there are 2 valid encoders, there used to be 8, however, the other 6 encoders would not give enough performance gains that it did not matter at all to have them, the 2 valid encoders are h264 and hevc, if you have choosen something other than h264 and hevc, it will spit out an error, there are 2 valid dynamic ranges, they are sdr and hdr, if you choose something else, it will spit out an error and as for the instances, if you choose any number above 8, it will also spit out an error.
 
 ### Step 2 - Setting Up The Workspace
-This step is all over interpolation.bat and so happens between other steps, what this step includes is creating the basic files needed like input, output, workspace, all the subworkspaces and sub-outs, and the algorithm.bats, it also includes copying the input file to the input folder so that it can be properly processed.
+This step is all over mintpr.bat and so happens between other steps, what this step includes is creating the basic files needed like input, output, workspace, all the subworkspaces and sub-outs, and the algorithm.bats, it also includes copying the input file to the input folder so that it can be properly processed.
 
 ### Step 3 - Reading Different Attributes of The Input Files & Writing The Findings
 This step reads the resolution of the input files, selects an appropriate bitrate and max-bitrate based on the resolution, interpolated rate, and dynamic range, and outputs that to a settings file.
