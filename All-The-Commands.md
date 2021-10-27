@@ -1,7 +1,17 @@
 # The Basics
-The syntax is: `MintPR filetype dynamicrange inlocation instances interpolatedrate encoder outlocation`
+The syntax is: `mintpr filetype dynamicrange inlocation instances interpolatedrate encoder outlocation`
 
-`MintPR` is to initialize the program, `filetype` is the file format that the input videos are in, `dynamicrange` is the dynamic range of the input videos, `inlocation` is the location of the input video file(it MUST be absolute and must direct to the folder that the video/videos is/are in), `instances` is how many concurrent threads you want, `interpolatedrate` is what you want the output frame rate to be, `encoder` is what encoder you want, and `outlocation` is pretty much the same as the inlocation except it is for the ouput file.
+`mintpr` is to initialize the program, `filetype` is the file format that the input videos are in, `dynamicrange` is the dynamic range of the input videos, `inlocation` is the location of the input video file(it MUST be absolute and must direct to the folder that the video/videos is/are in), `instances` is how many concurrent threads you want, `interpolatedrate` is what you want the output frame rate to be, `encoder` is what encoder you want, and `outlocation` is pretty much the same as the inlocation except it is for the ouput file.
+
+## Examples
+So for instance, if you wanted to interpolate an sdr, mp4 file to 60fps encoded with h264 using 2 threads, then you would type: 
+```
+mintpr mp4 sdr "location" 2 60 h264 "location"
+```
+If you wanted to interpolate an hdr, mkv file to 100fps encoding with hevc using 1 thread, then you would type:
+```
+mintpr mkv hdr "location" 1 100 hevc "location"
+```
 
 # The Details
 ## MintPR
