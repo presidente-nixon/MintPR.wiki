@@ -1,11 +1,11 @@
 # The Basics
-The syntax is: `interpolation filetype dynamicrange inlocation instances interpolatedrate encoder outlocation`
+The syntax is: `MintPR filetype dynamicrange inlocation instances interpolatedrate encoder outlocation`
 
-`interpolation` is to initialize the program, `filetype` is the file format that the input videos are in, `dynamicrange` is the dynamic range of the input videos, `inlocation` is the location of the input video file(it MUST be absolute and must direct to the folder that the video/videos is/are in), `instances` is how many concurrent threads you want, `interpolatedrate` is what you want the output frame rate to be, `encoder` is what encoder you want, and `outlocation` is pretty much the same as the inlocation except it is for the ouput file.
+`MintPR` is to initialize the program, `filetype` is the file format that the input videos are in, `dynamicrange` is the dynamic range of the input videos, `inlocation` is the location of the input video file(it MUST be absolute and must direct to the folder that the video/videos is/are in), `instances` is how many concurrent threads you want, `interpolatedrate` is what you want the output frame rate to be, `encoder` is what encoder you want, and `outlocation` is pretty much the same as the inlocation except it is for the ouput file.
 
 # The Details
-## Interpolation
-`interpolation` is the simple name given to multiprocessing for ffmpeg interpolation, the way it works whenever you initialize it is by being in the externals folder which is where the file interpolation.bat is located.
+## MintPR
+`MintPR` is the simple name given to multiprocessing for ffmpeg interpolation, the way it works whenever you initialize it is by being in the externals folder which is where the file interpolation.bat is located.
 ## Filetype
 `filetype` is known in the code as fileType, it is the container format that the input videos are in, this is important so that we can know what files are the input files and also being able to read a lot of the attributes that the videos contain, like resolution and duration.
 ## Dynamicrange
