@@ -3,7 +3,7 @@ This is a basic tutorial on how to start coding and developing MintPR.
 
 ## The Steps
 ### Step 1 - Download The Source Code
-Go to Mint mpr v0.5-alpha and download it: https://github.com/presidente-nixon/MintPR/releases/tag/v0.6-alpha
+Go to MintPR v0.7-alpha and download it: https://github.com/presidente-nixon/MintPR/releases/tag/v0.7-alpha
 ### Step 2 - Unzip The File
 Click on the file, at the top of file explorer, it should come up with extract all, click on that
 ### Step 3 - Start Developing
